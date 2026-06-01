@@ -6,21 +6,14 @@
 	<h3>A small raycasting engine in C with MLX42</h3>
 </div>
 
-<div align="center">
-	<a href="https://github.com/joaopedrogiancolidev/42_Cube3D/stargazers">
-		<img src="https://img.shields.io/github/stars/joaopedrogiancolidev/42_Cube3D?style=flat&color=purple" alt="Stars">
-	</a>
-	<a href="https://github.com/joaopedrogiancolidev/42_Cube3D/network/members">
-		<img src="https://img.shields.io/github/forks/joaopedrogiancolidev/42_Cube3D?style=flat&color=87CEEB" alt="Forks">
-	</a>
-	<img src="https://img.shields.io/github/languages/top/joaopedrogiancolidev/42_Cube3D?style=flat&color=4c1" alt="Top Language">
-	<img src="https://img.shields.io/github/last-commit/joaopedrogiancolidev/42_Cube3D?style=flat&color=e05d44" alt="Last Commit">
-	<a href="https://www.linkedin.com/in/jpgusp/">
-		<img src="https://img.shields.io/badge/LinkedIn-Jo%C3%A3o%20Pedro-blue?style=flat&logo=linkedin" alt="LinkedIn">
-	</a>
-</div>
-
 ---
+<div align="center">
+	<img src="https://img.shields.io/badge/Made%20with-C%20Language-00599C?style=flat&logo=c&logoColor=white" alt="C">
+	<img src="https://img.shields.io/badge/Engine-Raycasting%203D-purple?style=flat" alt="Raycasting">
+	<img src="https://img.shields.io/badge/Graphics-MiniLibX%20%2F%20X11-E95728?style=flat&logo=ubuntu&logoColor=white" alt="MLX">
+	<img src="https://img.shields.io/badge/Parser-Strict%20.cub%20Validation-708090?style=flat" alt="Parser">
+	<img src="https://img.shields.io/badge/Memory%20Check-Valgrind-brightgreen?style=flat" alt="Valgrind">
+</div>
 
 ## 📚 Table of Contents
 
@@ -293,8 +286,9 @@ Some useful references related to this project:
 
 
 ## Contact
-
 - João Pedro Giancoli – [LinkedIn](https://www.linkedin.com/in/jpgusp/)
 - GitHub – https://github.com/joaopedrogiancolidev
+- Arthur Correa – [LinkedIn](https://www.linkedin.com/in/armeneze/)
+- GitHub – https://www.linkedin.com/in/armeneze/
 
 Feel free to open *issues* or *pull requests* with suggestions, bug fixes or improvements to the architecture/organization of the code.
